@@ -43,6 +43,7 @@
 /* background for the whole page (for all pages?)*/
 .background {
   background-color: #B497BD;
+  background-image: linear-gradient(to bottom, #d3a8e0, #fbb3d0);
   height: 100%;
 }
 
@@ -75,7 +76,7 @@ h2 {
 
 /* container for introduction */
 .container {
-  background-color: #E6A9C1;
+  background-color: #fec2da;
   border-radius: 10px;
   height: 100%;
   width: 90%;
@@ -101,7 +102,7 @@ h2 {
 
 /* background for card body and accordion header for hobbies*/
 .card-body, .accordion-header {
-  background-color: #E6A9C1;
+  background-color: #fec2da;
 }
 
 /* image for hobbies */
@@ -136,10 +137,55 @@ h2 {
 /* footer for all pages*/
 footer {
   padding: 60px;
-  background-color: #d9bfdc;
+  background-color: #efbcf5;
   padding: 20px;
   text-align: center;
   font-family: "Courier New", Courier, monospace;
   font-size: 20px;
   bottom: 0;
+}
+
+/*PROJECTS SECTION*/
+/* projects in div (all 4) */
+.projects {
+  margin-bottom: 20px;
+  width: 100%;                
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 40px;
+}
+
+/*project name*/
+.card-title {
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  text-align: center;
+  font-size: 24px;
+}
+
+/* project description */
+.card-text {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 22px;
+  text-align: center;
+}
+
+.card.mb-3 {
+  margin: 40px;
+} 
+
+
+.btn.btn-primary {
+  background-color: #f8b5ff;
+  border-color: #d9bfdc;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 20px;
+  color: #3b3b3b;
+}
+
+.btn.btn-primary:hover {
+  background-color: #b78dbd;
+  border-color: #b78dbd;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 20px;
 }
